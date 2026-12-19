@@ -1,6 +1,6 @@
 ---
 name: sigmaos-mutexes-maintenance
-description: Maintain SigmaOS-mutexes (system): mutexes component
+description: "Maintain SigmaOS-mutexes (system): mutexes component"
 ---
 
 # SigmaOS-mutexes Maintenance & Parity Skill
