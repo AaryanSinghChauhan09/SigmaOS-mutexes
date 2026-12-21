@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** mutexes component
+- **Description:** mutual-exclusion primitives
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-mutexes` · Version `0.1.0` · Kind `kernel_subsystem` · Category `Kernel`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

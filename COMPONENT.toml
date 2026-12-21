@@ -3,7 +3,7 @@ name = "SigmaOS-mutexes"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "mutexes component"
+description = "mutual-exclusion primitives"
 upstream = []
 
 [contract]
