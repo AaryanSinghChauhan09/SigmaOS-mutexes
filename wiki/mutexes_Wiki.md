@@ -4,7 +4,7 @@ mutexes component
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-mutexes`
 - **Maturity:** Implemented
 - **Language:** rust
 
