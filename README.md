@@ -1,6 +1,6 @@
 # SigmaOS-mutexes
 
-- **Description:** mutexes component
+- **Description:** mutual-exclusion primitives
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~287 non-empty LOC
 - **Tests:** `tests/` present
